@@ -23,7 +23,7 @@ The slides (in Portuguese) used in the lectures given in 2023 can be found [here
 
 ### Autoloads
 * [Global](https://github.com/GamuxUnicamp/GamutoWare/wiki/Global)
-* [Core](https://github.com/GamuxUnicamp/GamutoWare/wiki/SoundController)
+* [Core](https://github.com/GamuxUnicamp/GamutoWare/wiki/Core)
 
 ### Contributing
 * [Implementing Minigames](https://github.com/GamuxUnicamp/GamutoWare/wiki/Implementing-Minigames)
