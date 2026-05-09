@@ -19,13 +19,11 @@ The slides (in Portuguese) used in the lectures given in 2023 can be found [here
 
 * [Minigame Packs and Filters](https://github.com/GamuxUnicamp/GamutoWare/wiki/Minigame-Packs-and-Filters)
 * [Minigame Data](https://github.com/GamuxUnicamp/GamutoWare/wiki/Minigame-Data)
-* [Minigame Loader](https://github.com/GamuxUnicamp/GamutoWare/wiki/Minigame-Loader)
+
 
 ### Autoloads
 * [Global](https://github.com/GamuxUnicamp/GamutoWare/wiki/Global)
-* [GlobalCamera](https://github.com/GamuxUnicamp/GamutoWare/wiki/GlobalCamera)
-* [NotificationCenter](https://github.com/GamuxUnicamp/GamutoWare/wiki/NotificationCenter)
-* [SoundController](https://github.com/GamuxUnicamp/GamutoWare/wiki/SoundController)
+* [Core](https://github.com/GamuxUnicamp/GamutoWare/wiki/SoundController)
 
 ### Contributing
 * [Implementing Minigames](https://github.com/GamuxUnicamp/GamutoWare/wiki/Implementing-Minigames)
