@@ -14,7 +14,6 @@ The slides (in Portuguese) used in the lectures given in 2023 can be found [here
 ### Making Minigames
 * [Minigame Ideas and Restriction](https://github.com/GamuxUnicamp/GamutoWare/wiki/Minigame-Ideas-and-Restrictions)
 * [Minigame Structure](https://github.com/GamuxUnicamp/GamutoWare/wiki/Minigame-Structure)
-* [Minigame Coding](https://github.com/GamuxUnicamp/GamutoWare/wiki/Minigame-Coding)
 
 ### Game Core
 
