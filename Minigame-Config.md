@@ -18,6 +18,9 @@ Define the title of the game in both **Portuguese** and **English**.
 
 ### Credits
 Set the creator's name and provide links to any third-party assets used.
+<p align="center">
+<img width="810" height="942" alt="image" src="https://github.com/user-attachments/assets/56449d15-ec18-46c3-9bee-73b8b6a8156e" />
+</p>
 
 ### Start Message
 Define the message that appears when the game starts. 
