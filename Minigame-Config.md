@@ -8,6 +8,10 @@ Minigames in **Gamutoware** must include specific signals and variables to inter
 
 ### Cover
 Link a **450 x 450 px** PNG image to serve as the game cover.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63124011/230739098-b0439fab-1d53-4b6f-8ff2-32cdbefbbc7b.png">
+</p>
+
 
 ### Title
 Define the title of the game in both **Portuguese** and **English**.
