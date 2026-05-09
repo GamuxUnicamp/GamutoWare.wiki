@@ -17,7 +17,7 @@ In this case, we do:
 
 ```
 git switch -C projeto-tiago-perrupato
-git pull https://github.com/tiagoperrupato/GamutoWare.git meu-projeto
+git pull --rebase https://github.com/tiagoperrupato/GamutoWare.git meu-projeto
 ```
 
 Note that if you have uncommitted changes, you may have to use `git stash` to stash them before pulling.
