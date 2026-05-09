@@ -16,8 +16,8 @@ git pull repository-link branch-name
 In this case, we do:
 
 ```
-git switch -C projeto-tiago-perrupato
-git pull --rebase https://github.com/tiagoperrupato/GamutoWare.git meu-projeto
+git switch -C projeto-luppi
+git pull --rebase https://github.com/LuppiCampos/GamutoWare.git meu-projeto
 ```
 
 Note that if you have uncommitted changes, you may have to use `git stash` to stash them before pulling.
@@ -30,7 +30,7 @@ This PR includes a lot of changes to /.godot. to remove them to the PR and make 
 
 ```
 git reset master
-git add microjogos/2026S1/projeto-tiagoperrupato/
+git add microjogos/2026S1/projeto-luppi/
 git commit -m 'Removes unneeded files'
 git push
 ```
