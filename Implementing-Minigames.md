@@ -39,6 +39,9 @@ Make sure that all files needed for the minigame to run are in its folder before
 
 After this, you can go to git and open a new pull request and label it as Minigame Implementation. 
 
+Verify before open the pull request if the destination is the GamuxUnicamp/GamutoWare master. 
+<img width="914" height="422" alt="image" src="https://github.com/user-attachments/assets/fc0e9220-fd41-4f7e-ae63-7b6600f944da" />
+
 ## Adding features
 
 Some minigames are missing essential features. Particularly, PRs are usually tagged with Missing Sound, Missing Icon or Incomplete Credits if there is something essential missing in a minigame. In this case, we have an icon that doesn't fit the 450x450 model, so we will replace it and push a new commit. Make sure only to merge minigames that have all these issues solved.
