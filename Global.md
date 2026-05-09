@@ -1,39 +1,45 @@
-Autoload used for controlling data between scenes. Has methods for transitioning between scenes and accessing save data.
+# SceneManager Autoload
 
-## Methods
+The **SceneManager** is an Autoload used to manage data persistence and flow between scenes. It provides methods for smooth scene transitions and accessing player save data.
 
-### goto_scene(path: String)
-Given a path, animated a transition between the current scene and the new one.
+---
 
-### goto_scene_and_call(path: String, method_name: String, parameters: Array)
-Given a path, calls goto_scene. Once the scene is instantiated, calls the given method on it.
+## Scene Transition Methods
 
-### get_minigame_settings() -> Array
-Gets a list of the current selected minigame packs and filters
+### `goto_scene(path: String)`
+Animates a transition from the current scene to the new scene specified by the `path`.
 
-### set_minigame_settings(minigame_settings: Array)
-Sets a list of the current selected minigame packs and filters
+### `goto_scene_and_call(path: String, method_name: String, parameters: Array)`
+Transitions to a new scene and immediately executes a specific method on the newly instantiated scene once it is ready.
 
-### get_minigame_settings() -> Array
-Gets a list of the current selected minigame packs
+---
 
-### set_minigame_settings(minigame_settings: Array)
-Sets a list of the current selected minigame packs
+## Settings & Filters
 
-### get_filter_settings() -> Array
-Gets a list of the current selected filters
+### `get_minigame_settings() -> Array`
+Returns a list of the currently selected minigame packs.
 
-### set_filter_settings(minigame_settings: Array)
-Sets a list of the current selected filters
+### `set_minigame_settings(settings: Array)`
+Updates the list of active minigame packs.
 
-### check_minigame(path: String) -> bool
-Return whether the given minigame has been played
+### `get_filter_settings() -> Array`
+Returns a list of the currently active difficulty or category filters.
 
-### register_minigame(path: String)
-Registers the given minigame as played
+### `set_filter_settings(filters: Array)`
+Updates the active filters used for minigame selection.
 
-### get_highscore() -> int
-Returns the current highscore
+---
 
-### get_highscore(highscore: int)
-Sets a new highscore
+## Progression & Stats
+
+### `check_minigame(path: String) -> bool`
+Checks if the specified minigame has been played during the current session or save state.
+
+### `register_minigame(path: String)`
+Marks the specified minigame as "played."
+
+### `get_highscore() -> int`
+Retrieves the current high score from the save data.
+
+### `set_highscore(score: int)`
+Updates the save data with a new high score.
