@@ -9,14 +9,14 @@ In the vast majority of cases, minigames aren't ready to be implemented as they 
 First, we will create a new branch to test the changes.
 
 ```
-git checkout -b project-name
+git switch -C project-name
 git pull repository-link branch-name
 ```
 
 In this case, we do:
 
 ```
-git checkout -b projeto-tiago-perrupato
+git switch -C projeto-tiago-perrupato
 git pull https://github.com/tiagoperrupato/GamutoWare.git meu-projeto
 ```
 
@@ -29,13 +29,13 @@ Now, you should have a local copy of the minigame's implementation to work with.
 This PR includes a lot of changes to /.godot. to remove them to the PR and make sure only the minigame is included in the PR, we do:
 
 ```
-git reset
-git add microjogos/2023S1/projeto-tiagoperrupato/
+git reset master
+git add microjogos/2026S1/projeto-tiagoperrupato/
 git commit -m 'Removes unneeded files'
 git push
 ```
 
-Make sure that all files needed for the minigame to run are in its folder before doing this. Most of the 2023 projects were made referencing the main.gd script in seu_projeto instead of the one in their own folder.
+Make sure that all files needed for the minigame to run are in its folder before doing this. Most of the 2023~25 projects were made referencing the main.gd script in seu_projeto instead of the one in their own folder.
 
 After this, you can go to git and open a new pull request and label it as Minigame Implementation. 
 
@@ -49,10 +49,10 @@ All minigames are loaded when the game starts, so we want to make sure they're a
 
 ## Adding to a minigame pack
 
-Adding a minigame to a minigame pack and making it playable means adding the paths to its main scene, cover and credits to `res://principal/recursos/data/Minigames.gd`. Make the needed changes to that file and commit them.
+Adding a minigame to a minigame pack and making it playable means adding the microgame.tres file to `class_of_20XX.tres` microgames array. Make the needed changes to that file and commit them.
 
 ## Testing
 
 Run the minigame pack in the minigame and test if the minigame is working for both the winning and losing cases. If there is something wrong, discover what it is and fix it.
 
-After everything is done, you can merge your PR into main. If you run into any problems, feel free to ask Moraguma for help!
+After everything is done, you can merge your PR into main. If you run into any problems, feel free to ask Gamux  for help!
