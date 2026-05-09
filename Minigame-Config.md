@@ -26,7 +26,7 @@ Set the creator's name and provide links to any third-party assets used.
 Define the message that appears when the game starts. 
 The minigame calls the `NotificationCenter` to display this explanation text. It is highly recommended that minigames use this text to provide a clear clue about what the player should do.
 <p align="center">
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ef5de0db-6fbf-4698-b2e2-88e755485255" />
+<img alt="image" src="https://github.com/user-attachments/assets/ef5de0db-6fbf-4698-b2e2-88e755485255" />
 </p>
 
 ### Main Scene
