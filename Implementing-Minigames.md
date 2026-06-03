@@ -10,7 +10,7 @@ First, we will create a new branch to test the changes.
 
 ```
 git switch -C project-name
-git pull repository-link branch-name
+git pull --rebase repository-link branch-name
 ```
 
 In this case, we do:
