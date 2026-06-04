@@ -30,7 +30,7 @@ This PR includes a lot of changes to /.godot. to remove them to the PR and make 
 
 ```
 git reset master
-git add microjogos/2026S1/projeto-luppi/
+git add microjogos/2026S1/project-name/
 git commit -m 'Removes unneeded files'
 git push
 ```
