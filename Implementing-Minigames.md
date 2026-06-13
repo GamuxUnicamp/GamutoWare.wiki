@@ -54,6 +54,12 @@ All minigames are loaded when the game starts, so we want to make sure they're a
 
 Adding a minigame to a minigame pack and making it playable means adding the microgame.tres file to `class_of_20XX.tres` microgames array. Make the needed changes to that file and commit them.
 
+<img width="356" height="331" alt="image" src="https://github.com/user-attachments/assets/07d652ff-9ec3-4192-920b-33b71a7594e9" />
+
+Click in Add Element, drag and drop the microgame.tres into the list.
+
+<img width="474" height="205" alt="image" src="https://github.com/user-attachments/assets/8c913446-2e9f-490d-9607-307531921449" />
+
 ## Testing
 
 Run the minigame pack in the minigame and test if the minigame is working for both the winning and losing cases. If there is something wrong, discover what it is and fix it.
